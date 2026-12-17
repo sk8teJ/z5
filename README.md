@@ -16,4 +16,4 @@
 - Переменные, вложенные правила и адаптивные media queries.
 
 ## Запуск
-Откройте проект в VS Code, установите **Live Sass Compiler**, откройте `scss/style.scss` и нажмите **Watch Sass**. CSS сохраняется в `css/style.css`. Для просмотра откройте `index.html` через Live Server. Изображения и шрифты загружаются из интернета.
+Откройте проект в VS Code, установите **Live Sass Compiler**, откройте `scss/style.scss` и нажмите **Watch Sass**. CSS сохраняется в `css/style.css`. Для просмотра откройте `index.html` через Live Server. Пять круглых фотографий находятся в `img/` и берутся из массива `$list-img-circle`. Остальные фотографии и шрифты загружаются из интернета.

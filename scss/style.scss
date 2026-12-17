@@ -3,12 +3,6 @@ $paper: #f2f0e9;
 $lime: #d8f36a;
 $muted: #777970;
 $list-img-circle: "smm.jpg", "email.png", "ya-direct.png", "seo.jpg", "cross.jpg";
-$circle-photo-urls:
-  "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=700&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=700&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=700&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&auto=format&fit=crop";
 @mixin flexible() {
   display: flex;
   justify-content: center;
@@ -414,7 +408,7 @@ footer {
   padding: 65px 0 75px;
 }
 
-// Имена из задания задают количество кругов, а ссылки дают реальные фотографии.
+// Для каждого круга берём локальную фотографию из списка выше.
 @for $i from 1 through length($list-img-circle) {
   .circle#{$i} {
     width: clamp(105px, 14vw, 170px);
@@ -425,7 +419,7 @@ footer {
     @include flexible;
     position: relative;
     overflow: hidden;
-    background-image: url(#{nth($circle-photo-urls, $i)});
+    background-image: url("../img/#{nth($list-img-circle, $i)}");
 
     &:after {
       content: "";
